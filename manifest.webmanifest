@@ -1,0 +1,84 @@
+{
+  "name": "COIN HUNTER",
+  "short_name": "COIN HUNTER",
+  "id": "com.ect.coinhunter",
+  "description": "💰 Win Gift Cards or Cash Prizes — Turn Gaming into a Side Hustle!\nPlay skill-based games, climb the leaderboard, and earn real rewards — whether it's cash prizes in Sri Lanka or digital gift cards globally. Compete weekly, stay on top, and make your game time fun and rewarding.\n\n🎮 About the Game\nDrive your modified pickup truck through the city streets on a mission to collect golden coins! Coin Hunter challenges you to steer, swerve, and gather as many coins as you can while cruising past parked cars and winding roads. It’s simple, fun, and all about the thrill of the hunt!\n\n⚠️ Important Eligibility Notes\n🔹Players who are registered with ECT Games (www.europeancitytech.com/registration) with matching GDevelop Account's Usernames will accepted for the leaderboard and qualify for rewards.\n🔹Sri Lankan Players: Eligible for cash prizes.\n🔹International Players: Eligible for digital gift cards.\n🔹Players under 18 must have parental consent to participate.\n\n📢 Stay Informed & Play Fair\n🔹 Check our Events page to see which competitions are live or coming up next.\n🔹 New leaderboard rounds launch weekly — don’t miss your shot at winning!\n🔹 Review our updated Rules & Regulations page to ensure you're eligible for prizes.\n\n🧠 FAQs\nQ1: How do I qualify for rewards?\nYou must be registered in ECT Games (www.europeancitytech.com/registration) and your GDevelop Account's Username must match your ECT Games registration.\n\nQ2: Who can win cash prizes?\nOnly Sri Lankan players are eligible for cash rewards.\n\nQ3: What do international players receive?\nPlayers outside Sri Lanka are rewarded with digital gift cards.\n\nQ4: Can players under 18 years old join for the Events?\nYes, but only with parental consent.\n\n🕹️ Controls\nPC/Laptops: Arrow Keys for Movement\nMobile Devices: Left-side Screen controls the Steering (Left, Right), Right-side Screen controls the Movement (Up, Down)\n\n💡 Play fair. Stay active. Win real prizes — only on ECT Games.",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": [{
+        "src": "b15c34c8bda17369dcab3db33bbe9a39706eeeedcc02876559329d312b5ffa6f-ios-icon-20.png.png",
+        "sizes": "20x20"
+      },{
+        "src": "4f7a4d1368848e571b6d35108325b94002b9722a913fe6c39d5e9b564321b1b8-ios-icon-29.png.png",
+        "sizes": "29x29"
+      },{
+        "src": "6601f87bad6af9cfb83a9b5e134ded3ff196a07ae42d1eec2a759889fdf2a36c-android-icon-36.png.png",
+        "sizes": "36x36"
+      },{
+        "src": "d8b7b49adf4c41980acf290851d662de7c5ec635c97055a8b9433290c1676195-ios-icon-40.png.png",
+        "sizes": "40x40"
+      },{
+        "src": "85f211f131125bafd86db42b746babcb29b9d99a348451cf002abb7bfc1fa336-android-icon-48.png.png",
+        "sizes": "48x48"
+      },{
+        "src": "adcd41a00ce03534ec2b2b2f14163b8a5589567a5244e09a458ec7768017140b-ios-icon-50.png.png",
+        "sizes": "50x50"
+      },{
+        "src": "dbaca1643f679e672f76ecd04e7505fc6cfeae44a3954e62ea0e11a53d8f248b-ios-icon-57.png.png",
+        "sizes": "57x57"
+      },{
+        "src": "d320e29778e47f7af4f808d6133f75939315dd64ba6515bde09f465f48d58c71-ios-icon-58.png.png",
+        "sizes": "58x58"
+      },{
+        "src": "b54119eee251676999e5985dabebbe090c87eb78832b937550a2db30a0fcd85a-ios-icon-60.png.png",
+        "sizes": "60x60"
+      },{
+        "src": "85a30096a00fe98e87b291467800b1124bf54732d1c0680328c888e16f928b77-android-icon-72.png.png",
+        "sizes": "72x72"
+      },{
+        "src": "181259428669e42ebbc3bb582385e97985bfe06051eb1e9ce4e3d08c253f7917-ios-icon-76.png.png",
+        "sizes": "76x76"
+      },{
+        "src": "b58293fcc25854e7d998daee47807875546ea5534677e31a412e449f7e16f33f-ios-icon-80.png.png",
+        "sizes": "80x80"
+      },{
+        "src": "95bca14f3a44a9cbe8ff94095b2d92d7577a490cd081516b9cf546dde93b815d-ios-icon-87.png.png",
+        "sizes": "87x87"
+      },{
+        "src": "6a492b25178fadbbac2220f88c3d07415b6248cdb1865fddce36b806febbe3a7-android-icon-96.png.png",
+        "sizes": "96x96"
+      },{
+        "src": "1c06e01436399f16e2bc85eb162e5286fae59920097817b8cef8e6ee189a1a91-ios-icon-100.png.png",
+        "sizes": "100x100"
+      },{
+        "src": "793601d4a9a29a4b75af0a965592e0787035d1b28bb9b167b73c3021ea9a4739-ios-icon-114.png.png",
+        "sizes": "114x114"
+      },{
+        "src": "1a2c4f7d62255168996fbebc1a5b83bc64a818efb5b12f858ec5ac2f03a237c3-ios-icon-120.png.png",
+        "sizes": "120x120"
+      },{
+        "src": "cb29c5d79618903d05dba0d7036fdca0897f356fe8047eb0d8ee4e5653783c7e-android-icon-144.png.png",
+        "sizes": "144x144"
+      },{
+        "src": "ee0beaacdded8c271d49c72ec1d4cbc16e0ee630c03550c95853dba2f7218369-ios-icon-152.png.png",
+        "sizes": "152x152"
+      },{
+        "src": "a5292c219cf506af74f0479a33a24e7df15d89b34cc65f5a4b376b8c9c3fd55f-ios-icon-167.png.png",
+        "sizes": "167x167"
+      },{
+        "src": "786a335363c79d7c34344f33c5582ebd6ae83fc7dcfece12672155e924638ba6-ios-icon-180.png.png",
+        "sizes": "180x180"
+      },{
+        "src": "2fb07488a8cb1218f7c37827502f8d42656886bd59ec4dbe5bc96c68a3f5614c-android-icon-192.png.png",
+        "sizes": "192x192"
+      },{
+        "src": "9a2669218595efa0128e71cc29d8af40a202f9ff96306eb5c579577e9a94f185-desktop-icon-512.png.png",
+        "sizes": "512x512"
+      },{
+        "src": "02322b8ee1bcf29f12977b5dcbe2be81fd9a1c37c226a2567da920d72fb55c08-ios-icon-1024.png.png",
+        "sizes": "1024x1024"
+      }]
+}
